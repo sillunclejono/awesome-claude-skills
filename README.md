@@ -143,6 +143,7 @@ Claude Skills are customizable workflows that teach Claude how to perform specif
 
 ### Business & Marketing
 
+- [BDR Job Scraper](./bdr-job-scraper/) - Scrapes BDR/SDR job listings globally from builtin.com, prioritises Australian roles, and exports a dated CSV ready for Notion import with hiring-manager search links.
 - [Brand Guidelines](./brand-guidelines/) - Applies Anthropic's official brand colors and typography to artifacts for consistent visual identity and professional design standards.
 - [Competitive Ads Extractor](./competitive-ads-extractor/) - Extracts and analyzes competitors' ads from ad libraries to understand messaging and creative approaches that resonate.
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.

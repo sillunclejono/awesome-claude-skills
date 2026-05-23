@@ -167,6 +167,7 @@ Claude Skills are customizable workflows that teach Claude how to perform specif
 - [Slack GIF Creator](./slack-gif-creator/) - Creates animated GIFs optimized for Slack with validators for size constraints and composable animation primitives.
 - [Theme Factory](./theme-factory/) - Applies professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages with 10 pre-set themes.
 - [Video Downloader](./video-downloader/) - Downloads videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options.
+- [YouTube Shorts Creator](./youtube-shorts-creator/) - Turns long-form videos (YouTube uploads, Zoom recordings, podcasts) into vertical 9:16 shorts for YouTube Shorts and Instagram Reels with burned-in captions, smart face-tracking reframe, and platform-specific titles, descriptions, and hashtags.
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
 
 ### Productivity & Organization

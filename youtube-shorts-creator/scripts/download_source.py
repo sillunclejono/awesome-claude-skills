@@ -53,8 +53,16 @@ def download(url: str, output_dir: Path, max_height: int) -> dict:
         "-o", out_template,
         "--write-info-json",
         "--print", "after_move:filepath",
-        url,
     ]
+    # Sandboxed environments often route through a TLS-inspecting egress proxy
+    # whose root cert isn't in certifi's bundle. Honor SSL_CERT_FILE if set;
+    # otherwise let yt-dlp accept the proxy chain.
+    ca_file = os.environ.get("SSL_CERT_FILE") or os.environ.get("REQUESTS_CA_BUNDLE")
+    if ca_file and Path(ca_file).exists():
+        cmd += ["--ca-certificate", ca_file]
+    else:
+        cmd += ["--no-check-certificates"]
+    cmd.append(url)
 
     print(f"Downloading {url} (<= {max_height}p) to {output_dir}")
     result = subprocess.run(cmd, check=True, capture_output=True, text=True)

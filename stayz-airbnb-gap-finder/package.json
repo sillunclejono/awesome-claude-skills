@@ -1,0 +1,13 @@
+{
+  "name": "stayz-airbnb-gap-finder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Identify holiday rentals listed on Stayz but not Airbnb across South Australia, and prioritise them as co-hosting prospects.",
+  "scripts": {
+    "pipeline": "python3 run_pipeline.py",
+    "dashboard": "npm --prefix dashboard run dev",
+    "dashboard:build": "npm --prefix dashboard run build",
+    "setup:dashboard": "npm --prefix dashboard install"
+  },
+  "license": "MIT"
+}

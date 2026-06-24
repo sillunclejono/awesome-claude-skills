@@ -1,0 +1,36 @@
+[
+  {
+    "region_id": "adelaide_hills",
+    "region": "Adelaide Hills",
+    "center": [
+      -35.027,
+      138.8
+    ],
+    "total_stayz": 30,
+    "total_airbnb": 18,
+    "stayz_only_count": 22,
+    "both_count": 8,
+    "avg_stayz_rate_aud": 266.17,
+    "avg_airbnb_rate_aud": 300.33,
+    "avg_rate_differential_aud": 34.16,
+    "avg_rate_differential_pct": 12.8,
+    "estimated_revenue_uplift_aud": 202027.5
+  },
+  {
+    "region_id": "adelaide_metro",
+    "region": "Adelaide Metro",
+    "center": [
+      -34.9285,
+      138.6007
+    ],
+    "total_stayz": 27,
+    "total_airbnb": 25,
+    "stayz_only_count": 13,
+    "both_count": 14,
+    "avg_stayz_rate_aud": 231.11,
+    "avg_airbnb_rate_aud": 270.56,
+    "avg_rate_differential_aud": 39.45,
+    "avg_rate_differential_pct": 17.1,
+    "estimated_revenue_uplift_aud": 105010.5
+  }
+]

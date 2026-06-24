@@ -1,0 +1,9 @@
+# Core pipeline has no third-party dependencies (stdlib only) so MOCK_MODE and
+# the full normalise/match/enrich/export flow run anywhere with Python 3.10+.
+
+# --- Live scraping (optional) -------------------------------------------------
+playwright>=1.44        # Stayz/Vrbo custom scraper
+apify-client>=1.7       # Airbnb (and optional Vrbo) managed actors
+python-dotenv>=1.0      # load .env into the environment
+
+# After installing playwright, run once: python -m playwright install chromium
